@@ -1,6 +1,8 @@
 
 # 👋 Hi, I'm 2siuuuu
+## 📊 Development Activity
 
+![GitHub Streak](https://streak-stats.demolab.com?user=2siuuuu&theme=transparent&hide_border=true)
 
 ## 🚀 Projects
 
