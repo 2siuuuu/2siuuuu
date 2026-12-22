@@ -12,6 +12,7 @@
 
 - [subway-time](https://github.com/2siuuuu/subway-time)
 - [I-m-1L-quiz](https://github.com/2siuuuu/I-m-1L-quiz)
+- [secretary](https://github.com/2siuuuu/secretary)
 
 ### 🤝 Team Projects
 
