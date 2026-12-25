@@ -4,6 +4,8 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=2siuuuu&theme=transparent&hide_border=true)
 
+[![Tokscale Stats](https://tokscale.ai/api/embed/2siuuuu/svg?template=minimal&color=purple&graph=1)](https://tokscale.ai/u/2siuuuu)
+
 ## 🚀 Projects
 
 현재 진행 중인 프로젝트
